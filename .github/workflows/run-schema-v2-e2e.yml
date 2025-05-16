@@ -35,7 +35,7 @@ jobs:
       - name: Build grafana
         run: make build
       - name: Install Cypress dependencies
-        uses: cypress-io/github-action@108b8684ae52e735ff7891524cbffbcd4be5b19f
+        uses: cypress-io/github-action@be1bab96b388bbd9ce3887e397d373c8557e15af
         with:
           runTests: false
       - name: Run dashboard scenes e2e
