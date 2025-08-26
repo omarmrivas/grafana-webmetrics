@@ -33,7 +33,7 @@ jobs:
           app_id: ${{ env.GRAFANA_PR_AUTOMATION_APP_ID }}
           private_key: ${{ env.GRAFANA_PR_AUTOMATION_APP_PEM }}
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           token: ${{ steps.generate_token.outputs.token }}
